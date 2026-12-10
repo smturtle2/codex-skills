@@ -150,7 +150,7 @@ jev-developer
 
 <img src="docs/assets/catalog/subtitle-creator.svg" width="960" alt="subtitle-creator">
 
-영상·음성과 기존 자막을 근거로 자연스러운 자막을 만들고, 읽기 좋은 문장 분할과 확보한 음성 근거에 맞춰 표시 시간을 다듬습니다.
+시간 정보가 있는 발화 자료를 바탕으로 자연스러운 SRT·WebVTT 자막을 만듭니다. 새 음성 인식과 오디오 분석은 각각 사용자가 명시적으로 요청하거나 허용한 경우에만 수행합니다.
 
 ```text
 Use $skill-installer.

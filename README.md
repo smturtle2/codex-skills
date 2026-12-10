@@ -150,7 +150,7 @@ jev-developer
 
 <img src="docs/assets/catalog/subtitle-creator.svg" width="960" alt="subtitle-creator">
 
-Create natural subtitles from video, audio, and available subtitle tracks, with readable segmentation and timing grounded in the available speech evidence.
+Create natural SRT or WebVTT subtitles from timed speech evidence. New speech recognition and audio analysis each require an explicit request or authorization.
 
 ```text
 Use $skill-installer.
