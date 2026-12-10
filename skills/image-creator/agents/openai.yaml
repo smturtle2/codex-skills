@@ -3,4 +3,4 @@ interface:
   short_description: "Generate, edit, and save raster images"
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon-large.png"
-  default_prompt: "Use $image-creator to generate or edit a raster image and save it in my project."
+  default_prompt: "Use $image-creator to generate or edit a raster image and save it at the requested destination, or at the root of the current project if none is specified."

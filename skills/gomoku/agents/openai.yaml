@@ -3,4 +3,4 @@ interface:
   short_description: "Play Gomoku with Codex in Python"
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon-large.png"
-  default_prompt: "Use $gomoku to open the board and play a game against me."
+  default_prompt: "Use $gomoku to open the board and play a game against the user."

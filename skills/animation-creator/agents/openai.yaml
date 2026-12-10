@@ -3,4 +3,4 @@ interface:
   short_description: "Create character animation assets"
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon-large.png"
-  default_prompt: "Use $animation-creator to animate this character performing my requested action and save the WebP in my project."
+  default_prompt: "Use $animation-creator to animate this character performing the action requested by the user and save the WebP at the requested destination, or at the root of the current project if none is specified."

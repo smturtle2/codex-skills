@@ -3,4 +3,4 @@ interface:
   short_description: "Natural EPUB translation workflow"
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon-large.png"
-  default_prompt: "Use $epub-translator to translate this EPUB into natural prose in my language and save a new EPUB."
+  default_prompt: "Use $epub-translator to translate the supplied EPUB into natural prose and save a new EPUB. Use the requested target language, or the user's language if none is specified."
